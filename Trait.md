@@ -67,6 +67,7 @@ use App\Traits\StaticResponseTrait;
 class BlogService {
     use StaticResponseTrait;
 
+    /** function to get data blog by id */
     ...
         $result = Blog::findOrFail($req->id);
         if(empty($result) $this->response400('Sorry, data request not found')
