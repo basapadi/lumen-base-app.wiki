@@ -1,6 +1,6 @@
 ## Documentation
 ### Trait
-##### App\Traits\DbTrait
+##### DbTrait
 DbTrait.php use for data pagination
 > Available methods
 - _setDefaultLimit(limit)_
@@ -29,7 +29,7 @@ class BlogService {
 
 ```
 
-##### App\Traits\StaticResponseTrait
+##### StaticResponseTrait
 StaticResponseTrait.php use for generalization response code, actually extend function from [App\Libraries\ApiResponse](#####App\Libraries\ApiResponse)
 
 > Available methods
@@ -63,7 +63,7 @@ StaticResponseTrait.php use for generalization response code, actually extend fu
     - **@return** array
 
 ### Library
-##### App\Libraries\ApiResponse
+##### ApiResponse
 > Available methods
 - _make(status, message = 'OK', data)_
     - Make array data into json response
