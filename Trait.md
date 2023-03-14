@@ -28,7 +28,7 @@ class BlogService {
 ```
 
 ### StaticResponseTrait
-StaticResponseTrait.php use for generalization response code, actually extend function from [App\Libraries\ApiResponse](#####App\Libraries\ApiResponse)
+StaticResponseTrait.php use for generalization response code, actually extend function from [App\Libraries\ApiResponse](https://github.com/Bataxdev/lumen-base-app/wiki/Library#apiresponse)
 
 > Available methods
 - _fakeResponse(status = 200, message, data)_
