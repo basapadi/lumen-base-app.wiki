@@ -1,4 +1,4 @@
-##### ApiResponse
+### ApiResponse
 > Available methods
 - _make(status, message = 'OK', data)_
     - Make array data into json response
