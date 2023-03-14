@@ -22,3 +22,20 @@
 - _setAppendMessageDir(direction)_
     - set http status message with direction by http status code
     - **@param** *direction* string message
+
+> Example use
+
+```
+use App\Traits\StaticResponseTrait;
+
+class BlogService {
+    use StaticResponseTrait;
+
+    /** function to get data blogs */
+    ...
+        $results = Blog::all();
+        return ApiResponse::make(true, 'Data loaded', $results);
+    ...
+}
+
+```
