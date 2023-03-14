@@ -1,4 +1,4 @@
-##### DbTrait
+### DbTrait
 DbTrait.php use for data pagination
 > Available methods
 - _setDefaultLimit(limit)_
@@ -27,7 +27,7 @@ class BlogService {
 
 ```
 
-##### StaticResponseTrait
+### StaticResponseTrait
 StaticResponseTrait.php use for generalization response code, actually extend function from [App\Libraries\ApiResponse](#####App\Libraries\ApiResponse)
 
 > Available methods
