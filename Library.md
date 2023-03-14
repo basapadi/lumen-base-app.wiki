@@ -26,10 +26,9 @@
 > Example use
 
 ```
-use App\Traits\StaticResponseTrait;
+use App\Libraries\ApiResponse;
 
 class BlogService {
-    use StaticResponseTrait;
 
     /** function to get data blogs */
     ...
