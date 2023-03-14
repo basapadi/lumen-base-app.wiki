@@ -62,7 +62,7 @@ StaticResponseTrait.php use for generalization response code, actually extend fu
 > Example use
 
 ```
-use App\Traits\DbTrait;
+use App\Traits\StaticResponseTrait;
 
 class BlogService {
     use StaticResponseTrait;
