@@ -1,5 +1,5 @@
 ## Documentation
-
+### Trait
 ##### App\Traits\DbTrait
 DbTrait.php use for data pagination
 > Available methods
@@ -62,6 +62,7 @@ StaticResponseTrait.php use for generalization response code, actually extend fu
     - **@param** *appendText*append text to response
     - **@return** array
 
+### Library
 ##### App\Libraries\ApiResponse
 > Available methods
 - _make(status, message = 'OK', data)_
