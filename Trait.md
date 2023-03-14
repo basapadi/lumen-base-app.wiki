@@ -59,3 +59,16 @@ StaticResponseTrait.php use for generalization response code, actually extend fu
     - To make response 404 (server error)
     - **@param** *appendText*append text to response
     - **@return** array
+> Example use
+
+```
+use App\Traits\DbTrait;
+
+class BlogService {
+    use StaticResponseTrait;
+
+    ...
+        $result = Blog::findOrFail($req->id);
+        if(empty($result) $this->response400('Sorry, data request not found')
+    ...
+}
