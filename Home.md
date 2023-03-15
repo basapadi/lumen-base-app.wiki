@@ -29,6 +29,7 @@
 #### Available Features
 - Authentication Middleware
 - Data Pagination
+- Image Upload
 
 ## Documentation Lumen Base App
 - App\Traits (https://github.com/Bataxdev/lumen-base-app/wiki/Trait)
