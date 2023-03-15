@@ -26,11 +26,13 @@
 - User Login using JWT Auth
 - User Logout
 
+#### Available Helpers
+- config_path()
+- urlGenerator()
+- asset()
+- public_path()
+
 #### Available Features
 - Authentication Middleware
 - Data Pagination
 - Image Upload
-
-## Documentation Lumen Base App
-- App\Traits (https://github.com/Bataxdev/lumen-base-app/wiki/Trait)
-- App\Libraries (https://github.com/Bataxdev/lumen-base-app/wiki/Library)
