@@ -73,3 +73,17 @@ class BlogService {
         if(empty($result) $this->response400('Sorry, data request not found')
     ...
 }
+
+```
+### UploadTrait
+UploadTrait.php use for Upload Image,File,Video into server
+> Available methods
+- _UploadImage(Request req,array options)_
+     * @param req Illuminate\Http\Request;
+     * @param options array, options available:
+        - file: string - Attribute image request, default: image
+        - size: array - final size [x,y] default: [300,300]
+        - path: string - Destination path
+        - permission: integer - set permission folder of destination path, default: 777,
+        - rules: string - Laravel validation format
+     * @return array Image Attributes
