@@ -1,3 +1,35 @@
+## Lumen Base App 
+ This lumen base project can use for production project but **not recommended**. Maybe project structure has been added,removed or modified. If you want request new feature on this project you can create new issue on this repository.
+
+#### Author
+> Bachtiar Panjaitan <bachtiarpanjaitan0@gmail.com>
+
+#### Requirements
+- PHP 7.4+
+- Laravel Lumen 8.3+
+
+#### Installed Packages
+- doctrine/dbal
+- intervention/image
+- league/fractal
+- nesbot/carbon
+- spatie/laravel-fractal
+- tymon/jwt-auth
+
+#### Available Migrations
+- User Migration
+
+#### Available Data Seeds
+- User data seed
+
+#### Available Routes
+- User Login using JWT Auth
+- User Logout
+
+#### Available Features
+- Authentication Middleware
+- Data Pagination
+
 ## Documentation Lumen Base App
 - App\Traits (https://github.com/Bataxdev/lumen-base-app/wiki/Trait)
 - App\Libraries (https://github.com/Bataxdev/lumen-base-app/wiki/Library)
