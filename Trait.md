@@ -78,7 +78,7 @@ class BlogService {
 ### UploadTrait
 UploadTrait.php use for Upload Image,File,Video into server
 > Available methods
-- _UploadImage(Request req,array options)_
+- _uploadImage(Request req,array options)_
      * @param req Illuminate\Http\Request;
      * @param options array, options available:
         - file: string - Attribute image request, default: image
@@ -87,3 +87,17 @@ UploadTrait.php use for Upload Image,File,Video into server
         - permission: integer - set permission folder of destination path, default: 777,
         - rules: string - Laravel validation format
      * @return array Image Attributes
+- _uploadFile(Request req,array options)_
+     * @param req Illuminate\Http\Request;
+     * @param options array, options available:
+        - file: string - Attribute request, default: file
+        - path: string - Destination path
+        - permission: integer - set permission folder of destination path, default: 777,
+     * @return array
+- _listPath(path, flag)_
+     get list directory or file in path
+     * path string
+     * flag integer, available :
+       - GLOB_ONLYDIR
+       - GLOB_MARK
+     * @return array
