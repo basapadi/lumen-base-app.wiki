@@ -101,3 +101,10 @@ UploadTrait.php use for Upload Image,File,Video into server
        - GLOB_ONLYDIR
        - GLOB_MARK
      * @return array
+
+### TerbilangTrait
+TerbilangTrait.php use for convert an integer,double into string spelling based on Indonesian
+> Available methods
+- _terbilang(value)_
+  * @param value integer,double convert into string
+  * @return string
