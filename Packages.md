@@ -1,13 +1,13 @@
 ### Btx/QueryFilter/Trait.php
-Now API parameters can be used with the REST API to filter, sort, and paginate results and to select fields and filtering relation up to 3 deep relationships. Additionally, specific parameters related to optional features can be used.
+Now API parameters can be used with the REST API to filter, sort and paginate results and to select fields and filtering relation up to 3 deep relationships. Additionally, specific parameters related to optional features can be used.
 
 see [Source Code](https://github.com/Bataxdev/lumen-base-app/tree/main/packages/btx/query/src/Traits)
 
 #### Support Query Filter
 | Query | Required | Description | Example|
 |--|--|--|--|
-| _limit | true | limit data result | _limit: 10|
-| _page | true | retrieve data page-n | _page: 1|
+| _limit | required | limit data result | _limit: 10|
+| _page | required | retrieve data page-n | _page: 1|
 | _sort:[column]:[sort type] | optional | sorting data by column| _sort: id:desc or _sort: id:asc|
 | [column]_is | optional | get data where column value is [value] |id_is: 5|
 | [column]_contain | optional | get data where column value contain [value] |username_contain: admin|
