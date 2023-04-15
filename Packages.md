@@ -1,5 +1,7 @@
 ### Btx/QueryFilter/Trait.php
 Now API parameters can be used with the REST API to filter, sort, and paginate results and to select fields and filtering relation up to 3 deep relationships. Additionally, specific parameters related to optional features can be used.
+
+#### Support Query Filter
 | Query | Required | Description | Example|
 |--|--|--|--|
 | _limit | true | limit data result | _limit: 10|
@@ -18,3 +20,15 @@ Now API parameters can be used with the REST API to filter, sort, and paginate r
 | [column]_in | optional | get data where column value in [values] | age_in: 10,25,30|
 | [column]_notin | optional | get data where column value not in [values] | age_in: 10,25,30|
 
+#### Query Filter in Relationship Database
+Even query can filter data in relationship table up to 3 deep table relationship. Example relationship data
+```mermaid
+graph LR
+A[User] -- user has one department --> B[Department]
+B[Department] -- department has many division --> C[Division]
+```
+so, to filter data using department name or division name from user list you can using parameter like:
+| Query | Description
+|--|--|
+|department__name_is| filter user using department name where department name is [value] | 
+|department__division__name_is| filter user using division name where division name is [value] | 
