@@ -27,8 +27,31 @@ graph LR
 A[User] -- user has one department --> B[Department]
 B[Department] -- department has many division --> C[Division]
 ```
+and your user model and department model must be:
+```
+//user model
+class User extends Model
+{
+   ...
+   public function department(){
+      return $this->hasOne(Department::class,'id');
+   }
+   ...
+}
+
+//Department model
+class Department extends Model
+{
+   ...
+   public function division(){
+      return $this->hasMany(Division::class);
+   }
+   ...
+}
+```
+
 so, to filter data using department name or division name from user list you can using parameter with *__* (double underscore) like:
-| Query | Description
+| Query | Description|
 |--|--|
 |department__name_is| filter user using department name where department name is [value] | 
 |department__division__name_is| filter user using division name where division name is [value] | 
