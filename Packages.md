@@ -27,7 +27,7 @@ graph LR
 A[User] -- user has one department --> B[Department]
 B[Department] -- department has many division --> C[Division]
 ```
-so, to filter data using department name or division name from user list you can using parameter like:
+so, to filter data using department name or division name from user list you can using parameter with *__* (double underscore) like:
 | Query | Description
 |--|--|
 |department__name_is| filter user using department name where department name is [value] | 
