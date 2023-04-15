@@ -57,3 +57,26 @@ so, to filter data using department name or division name from user list you can
 |--|--|
 |department__name_is| filter user using department name where department name is [value] | 
 |department__division__name_is| filter user using division name where division name is [value] | 
+
+#### How to use?
+- Import Trait From Btx Package in your controller with `use Btx\QueryFilter\Traits\QueryFilter;`
+- Implement the trait `use QueryFilter`
+- Before query executing use function on trait `$this->filter(Model)`
+
+Example:
+```
+use Btx\QueryFilter\Traits\QueryFilter; 
+class UserController extends Controller(){
+   use QueryFilter;
+
+   public function getUsers(Request $request){
+        $users = User::with('department');
+        $this->filter($users);
+        $users->get();
+
+        return response()->json(['data' => $users]);
+   }
+   
+}
+
+```
