@@ -22,7 +22,7 @@ see [Source Code](https://github.com/Bataxdev/lumen-base-app/tree/main/packages/
 | [column]_null | optional | get data where column is null | address_null |
 | [column]_notnull | optional | get data where column is not null | address_notnull |
 | [column]_in | optional | get data where column value in [values] | age_in: 10,25,30|
-| [column]_notin | optional | get data where column value not in [values] | age_in: 10,25,30|
+| [column]_notin | optional | get data where column value not in [values] | age_notin: 10,25,30|
 
 #### Query Filter in Relationship Database
 Even query can filter data in relationship table up to 3 deep table relationship. Example relationship data
