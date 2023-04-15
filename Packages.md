@@ -1,7 +1,7 @@
 ### Btx/QueryFilter/Trait.php
 Now API parameters can be used with the REST API to filter, sort and paginate results and to select fields and filtering relation up to 3 deep relationships. Additionally, specific parameters related to optional features can be used.
 
-> NOTE: Only work with SQL database like MySQL, SQlServer, PostgreSQL, SQLite, MariaDB
+> NOTE: Only work with SQL database like MySQL, SQLServer, PostgreSQL, SQLite, MariaDB
 
 see [Source Code](https://github.com/Bataxdev/lumen-base-app/tree/main/packages/btx/query/src/Traits)
 
