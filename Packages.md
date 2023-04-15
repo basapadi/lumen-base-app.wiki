@@ -53,7 +53,7 @@ class Department extends Model
 ```
 
 so, to filter data using department name or division name from user list you can using parameter with *__* (double underscore) like:
-| Query | Description|
+| Param Key | Description|
 |--|--|
 |department__name_is| filter user using department name where department name is [value] | 
 |department__division__name_is| filter user using division name where division name is [value] | 
