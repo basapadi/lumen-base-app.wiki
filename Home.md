@@ -36,5 +36,5 @@
 #### Available Features
 - Authentication Middleware
 - Data Pagination
-- Query Filter using request
+- Query Filter Using Request
 - Image Upload
