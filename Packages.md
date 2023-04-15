@@ -53,10 +53,10 @@ class Department extends Model
 ```
 
 so, to filter data using department name or division name from user list you can using parameter with *__* (double underscore) like:
-| Param Key | Description|
-|--|--|
-|department__name_is| filter user using department name where department name is [value] | 
-|department__division__name_is| filter user using division name where division name is [value] | 
+| Param Key | Description| Example |
+|--|--|--|
+|department__name_is| filter user using department name where department name is [value] | department__name_is:production |
+|department__division__name_is| filter user using division name where division name is [value] | department__division__name_is: it |
 
 #### How to use?
 - Import Trait From Btx Package in your controller with `use Btx\QueryFilter\Traits\QueryFilter;`
