@@ -15,6 +15,7 @@
 - nesbot/carbon
 - spatie/laravel-fractal
 - tymon/jwt-auth
+- flipbox/lumen-generator
 
 #### Available Migrations
 - User Migration
@@ -35,4 +36,5 @@
 #### Available Features
 - Authentication Middleware
 - Data Pagination
+- Query Filter using request
 - Image Upload
